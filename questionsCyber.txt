@@ -1,0 +1,401 @@
+Fundamentals of Cybersecurity Quiz
+Section 1: GUI vs CLI (5 Questions)
+1.	What does CLI stand for?
+A. Client Language Interface
+B. Command Line Interface
+C. Control Line Input
+D. Core Layer Interface
+
+2.	Which of the following is an example of a GUI-based operating system?
+A. DOS
+B. Windows 11
+C. Bash
+D. Terminal
+
+3.	What is a major advantage of using CLI over GUI?
+A. Better graphics
+B. Easier for beginners
+C. Faster for experienced users
+D. Uses more system resources
+
+4.	Which tool is typically used in CLI environments to run network diagnostics?
+A. Paint
+B. File Explorer
+C. ping
+D. WordPad
+5.	Which is NOT true about CLI?
+A. It is text-based
+B. Requires memorization of commands
+C. Always requires internet
+D. Offers powerful control
+
+Section 2: OSI Model Layers (6 Questions)
+6.	How many layers are in the OSI model?
+A. 5
+B. 6
+C. 7
+D. 8
+
+7.	Which OSI layer is responsible for routing data?
+A. Application
+B. Network
+C. Transport
+D. Data Link
+
+8.	Encryption is typically performed at which OSI layer?
+A. Session
+B. Transport
+C. Presentation
+D. Physical
+9.	Which layer ensures data is sent in the correct sequence?
+A. Physical
+B. Transport
+C. Network
+D. Session
+
+10.	Which layer does IP operate at?
+A. Application
+B. Data Link
+C. Network
+D. Session
+11.	At which layer would you find switches operating?
+A. Application
+B. Network
+C. Data Link
+D. Transport
+
+Section 3: TCP/IP (3 Questions)
+12.	TCP stands for:
+A. Transmission Control Protocol
+B. Transfer Control Protocol
+C. Terminal Control Protocol
+D. None
+
+13.	Which protocol ensures reliable data transmission?
+A. UDP
+B. IP
+C. TCP
+D. HTTP
+
+14.	What does IP stand for in TCP/IP?
+A. Internet Positioning
+B. Internet Protocol
+C. Internal Protocol
+D. Internet Processing
+
+
+Section 4: Network Topologies (3 Questions)
+15.	Which topology connects every device to a central hub?
+A. Mesh
+B. Ring
+C. Bus
+D. Star
+
+16.	Which topology offers the best redundancy?
+A. Star
+B. Mesh
+C. Bus
+D. Ring
+
+17.	Which topology uses a single backbone cable?
+A. Ring
+B. Mesh
+C. Bus
+D. Star
+
+Section 5: Cryptography (6 Questions)
+18.	Which encryption uses the same key for encryption and decryption?
+A. Symmetric
+B. Asymmetric
+C. Hash
+D. Hybrid
+
+19.	Which is an example of classical encryption?
+A. RSA
+B. AES
+C. Substitution Cipher
+D. SHA-256
+
+20.	Which encryption involves a public and a private key?
+A. Symmetric
+B. Asymmetric
+C. Classical
+D. Transposition
+
+21.	Hashing algorithms are used to:
+A. Encrypt data
+B. Decrypt data
+C. Convert data to fixed values
+D. Transfer data
+
+22.	What is Hybrid Encryption?
+A. Only uses one key
+B. Mix of symmetric and asymmetric encryption
+C. Uses no keys
+D. Classical method
+
+23.	Quantum cryptography uses which principle?
+A. Static encryption
+B. Speed of light
+C. Quantum entanglement
+D. Dual keys
+
+
+ Section 6: Types of Hackers (3 Questions)
+24.	A white hat hacker is:
+A. A criminal hacker
+B. Hired for ethical hacking
+C. Works alone
+D. Attacks banks
+
+25.	Which hacker type hacks for social or political reasons?
+A. White hat
+B. Gray hat
+C. Hacktivist
+D. Script kiddie
+
+26.	A hacker who tests systems without permission but doesn't intend harm is:
+A. Black hat
+B. White hat
+C. Gray hat
+D. Blue hat
+
+
+ Section 7: Types of Malware (4 Questions)
+27.	Malware that replicates itself and spreads to other systems is called:
+A. Trojan
+B. Worm
+C. Spyware
+D. Ransomware
+
+28.	Which malware disguises itself as a legitimate program?
+A. Trojan
+B. Worm
+C. Rootkit
+D. Virus
+
+29.	Which malware encrypts files and demands money?
+A. Virus
+B. Ransomware
+C. Worm
+D. Spyware
+
+30.	Which malware hides and gives attackers control over your system?
+A. Adware
+B. Rootkit
+C. Spyware
+D. Trojan
+
+Section 8: Protocols (5 Questions)
+31.	What does ARP stand for?
+A. Address Routing Protocol
+B. Address Resolution Protocol
+C. Access Routing Path
+D. Application Request Protocol
+
+32.	ARP is used to map:
+A. MAC to IP
+B. IP to MAC
+C. DNS to IP
+D. Port to MAC
+
+33.	SYN is used during:
+A. Authentication
+B. DNS resolution
+C. TCP handshake
+D. ARP response
+
+34.	SYN flood is a type of:
+A. Firewall
+B. Encryption
+C. DDoS attack
+D. Packet filtering
+
+35.	Which layer uses ARP?
+A. Network
+B. Data Link
+C. Transport
+D. Session
+
+Section 9: Networking Hardware (3 Questions)
+36.	Which cable is commonly used in Ethernet networks?
+A. Coaxial
+B. Twisted pair
+C. Fiber
+D. HDMI
+
+37.	Which cable is immune to electromagnetic interference?
+A. UTP
+B. Coaxial
+C. Fiber optic
+D. Twisted pair
+
+38.	Which type of cable has BNC connectors?
+A. Twisted Pair
+B. HDMI
+C. Coaxial
+D. Fiber
+
+Section 10: DHCP Server (2 Questions)
+39.	What does DHCP stand for?
+A. Data Host Control Protocol
+B. Dynamic Host Configuration Protocol
+C. Direct Host Communication Protocol
+D. Digital Host Central Point
+40.	DHCP provides:
+A. IP addresses automatically
+B. Encryption
+C. DNS translation
+D. File transfer
+
+ Section 11: Red Team vs Blue Team (2 Questions)
+41.	Red teams are responsible for:
+A. Network defense
+B. Compliance
+C. Penetration testing
+D. Auditing
+42.	Blue teams specialize in:
+A. Attacking systems
+B. Threat detection and defense
+C. Policy writing
+D. None
+
+ Section 12: Cyber Threat Monitoring (2 Questions)
+43.	Live cyber threat maps are used to:
+A. Watch videos
+B. Monitor active attacks globally
+C. Browse the internet
+D. Create backups
+
+44.	Which tool shows real-time cyber attacks visually?
+A. Nmap
+B. Wireshark
+C. Norse Attack Map
+D. Netcat
+
+
+Section 13: Encryption Techniques (6 Questions)
+45.	Substitution cipher replaces:
+A. Rows with columns
+B. One symbol with another
+C. Numbers with images
+D. Keys with hashes
+
+46.	Transposition cipher changes:
+A. Encryption keys
+B. Order of characters
+C. Content to binary
+D. Encryption algorithm
+
+47.	Which is a modern symmetric encryption method?
+A. RSA
+B. AES
+C. DES
+D. Both B and C
+
+48.	Which is most secure among the following?
+A. Substitution
+B. Transposition
+C. Hybrid encryption
+D. Caesar cipher
+
+49.	SHA-256 is a:
+A. Key generation algorithm
+B. Hashing algorithm
+C. Symmetric cipher
+D. Asymmetric cipher
+
+50.	Which encryption technique could become obsolete due to quantum computing?
+A. Hashing
+B. Symmetric
+C. Asymmetric
+D. Transposition
+
+ Section 14: Networking Devices
+Section 1: Routers (4 Questions)
+1.	What is the primary function of a router in a network?
+A. Connect devices within the same network
+B. Transmit broadcast signals
+C. Route data between different networks
+D. Connect USB devices
+2.	Routers operate at which layer of the OSI model?
+A. Data Link
+B. Network
+C. Transport
+D. Physical
+3.	Which of the following can assign IP addresses to devices?
+A. Switch
+B. Hub
+C. Bridge
+D. Router (with DHCP)
+4.	Routers use which of the following to determine the best path?
+A. MAC address
+B. IP address
+C. Device name
+D. Broadcast ID
+
+Section 2: Switches (4 Questions)
+5.	What does a switch use to forward data to the correct device?
+A. IP address
+B. Port number
+C. MAC address
+D. Hostname
+
+6.	Switches operate at which OSI layer?
+A. Application
+B. Network
+C. Data Link
+D. Transport
+
+7.	Which device reduces collisions in a network?
+A. Hub
+B. Switch
+C. Repeater
+D. Modem
+
+8.	A managed switch differs from an unmanaged switch by offering:
+A. More ports
+B. Internet access
+C. Configuration capabilities
+D. Faster speeds
+
+ Section 3: Hubs (3 Questions)
+9.	What is a major limitation of hubs?
+A. They use IP addresses
+B. They work only wirelessly
+C. They broadcast data to all ports
+D. They are encrypted
+10.	Which OSI layer do hubs operate at?
+A. Physical
+B. Network
+C. Transport
+D. Data Link
+11.	In terms of intelligence, hubs are considered:
+A. Smart devices
+B. Routing devices
+C. Passive devices
+D. Intelligent forwarding devices
+ Section 4: Bridges (4 Questions)
+12.	What is the purpose of a bridge in networking?
+A. To connect devices to the internet
+B. To increase internet speed
+C. To connect and filter traffic between two LAN segments
+D. To assign IP addresses
+
+13.	Bridges operate at which layer of the OSI model?
+A. Transport
+B. Network
+C. Data Link
+D. Session
+
+14.	Which device can help reduce network congestion by segmenting traffic?
+A. Hub
+B. Bridge
+C. Repeater
+D. Modem
+
+15.	What addressing method does a bridge use to forward data?
+A. IP address
+B. Hostname
+C. MAC address
+D. Port number
